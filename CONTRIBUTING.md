@@ -5,7 +5,7 @@
 - Linux, x86_64 or aarch64, with glibc: `flake.nix` declares only those two systems and
   `pnpm-workspace.yaml`'s `supportedArchitectures` pins linux/glibc, so on macOS or Windows use a Linux VM or WSL
 - Nix with flakes
-- Node.js 24
+- Node.js 26
 - pnpm (the version pinned in `package.json`'s `packageManager`)
 
 The dev shell (`nix develop`) puts every tool on PATH, `bin/dprint` included; on a bare
