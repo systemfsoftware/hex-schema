@@ -1,0 +1,9 @@
+"@systemfsoftware/effect-schema-extensions@1.0.4":
+  dir: packages/effect-schema-extensions
+  intents:
+    - depend-on-npm-packages
+"@systemfsoftware/hex-schema@2.0.4":
+  dir: packages/hex-schema
+  intents:
+    - depend-on-npm-packages
+    - pnpm-versioning
