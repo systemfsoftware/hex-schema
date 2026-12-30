@@ -2,8 +2,16 @@
   dir: packages/effect-schema-extensions
   intents:
     - depend-on-npm-packages
+"@systemfsoftware/effect-schema-extensions@2.0.0":
+  dir: packages/effect-schema-extensions
+  intents:
+    - require-node-26
 "@systemfsoftware/hex-schema@2.0.4":
   dir: packages/hex-schema
   intents:
     - depend-on-npm-packages
     - pnpm-versioning
+"@systemfsoftware/hex-schema@3.0.0":
+  dir: packages/hex-schema
+  intents:
+    - require-node-26
