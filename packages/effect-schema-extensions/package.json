@@ -1,6 +1,9 @@
 {
   "name": "@systemfsoftware/effect-schema-extensions",
   "license": "Apache-2.0",
+  "engines": {
+    "node": ">=26"
+  },
   "version": "1.0.4",
   "author": "Ryan Lee <drdgvhbh@gmail.com>",
   "repository": {
